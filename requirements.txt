@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+sqlalchemy
+spacy
+sentence-transformers
+nltk
+pydantic
